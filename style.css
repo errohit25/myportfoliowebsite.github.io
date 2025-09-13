@@ -1,0 +1,118 @@
+body .one {
+    background-image: url("../public/image/bg2.png");
+    height: 100vh;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+.title {
+    color: black;
+    font-size: 30px;
+    background-color: rgba(255, 255, 255, 0.76);
+    padding: 5px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+span {
+    text-decoration: underline;
+}
+
+.plane {
+    color: red;
+}
+
+.j {
+    color: orangered;
+}
+
+.box {
+    background-color: rgba(255, 255, 255, 0.76);
+    height: 400px;
+    width: 400px;
+}
+
+body .box {
+
+    margin-top: 170px;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+    text-align: center;
+
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+}
+
+h1 {
+    margin-bottom: 10px;
+    margin-top: 0px;
+    color: #333;
+}
+
+.box input {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.box button {
+    width: 95%;
+    padding: 12px;
+    margin-top: 10px;
+    background: #007BFF;
+    border-radius: 8px;
+    font-size: 16px;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.box button:hover {
+    background: #0056b3;
+}
+
+.box .mode-box {
+    width: 90%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    background-color: white;
+}
+
+.mode-box select,
+option {
+
+    border: none;
+    background-color: white;
+    text-align: center;
+    color: black;
+    font-weight: bolder;
+
+}
+
+.output {
+    background-image: url("./image/train.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    height: 100vh;
+    width: 100%;
+}

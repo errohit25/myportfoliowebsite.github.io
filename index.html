@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plane your trip</title>
+    <link rel="stylesheet" src="../node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="../public/image/logo.png" type="image/x-icon">
+</head>
+
+<body>
+    <section class="one">
+        <header>
+            <div class="title">
+                <span><span class="plane">Plane</span> your <span class="j">Journey</span> </span>
+            </div>
+        </header>
+        <section class="box">
+            <h1>Plane your Trip</h1>
+            <form id="trainForm">
+
+                <div>
+                    <label for="startFrom">From</label>
+                    <input type=" text" placeholder="Start" class="start" id="start">
+                </div>
+                <div>
+                    <label for="end">To </label>
+                    <input type="text" placeholder="End" class="end" id="end">
+                </div>
+                <div>
+                    <label for="date">Departure</label>
+
+                    <input type="date" id="date" class="date">
+                </div>
+                <div class="mode-box">
+                    <label for="mode">Select Travel Mode</label>
+                    <select class="mode" id="mode">
+                        <option value=""></option>
+                        <option value="Train">Train</option>
+                        <option value="Bus">Bus</option>
+                        <option value="Car">Car</option>
+                        <option value="Airplane">Airplane</option>
+                    </select>
+                </div>
+                <div class="btn">
+                    <button type="submit">Search </button>
+                </div>
+
+
+            </form>
+
+        </section>
+    </section>
+    <section class="output">
+        <div id="results">
+            <h2>Available Trains</h2>
+            <table id="trainTable">
+                <thead>
+                    <tr>
+                        <th>Train No</th>
+                        <th>Name</th>
+                        <th>Departure</th>
+                        <th>Arrival</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+                <tbody>
+
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+</body>
+<script src="../src/data.js"></script>
+<!---->
+
+</html>
